@@ -1,0 +1,52 @@
+.hero .detail .title,
+.hero .detail .subTitle,
+.hero .detail .button {
+    
+    transform: translateY(50px);
+    filter: blur(20px);
+    opacity: 0;
+    animation: showDetail 0.5s 1s linear 1 forwards;
+}
+
+@keyframes showDetail {
+    to {
+        transform: translateY(0);
+        filter: blur(0);
+        opacity: 1;
+    }
+}
+
+.hero .detail .title {
+    animation-delay: 1s;
+}
+.hero .detail .subTitle {
+    animation-delay: 1.4s;
+}
+.hero .detail .button {
+    animation-delay: 1.8s;
+}
+
+.slider .list .item:nth-child(1) {
+    z-index: 1;
+}
+.slider.play .item:nth-child(1) img {
+    opacity: 0;
+    animation: slideImg 2s 5s linear 1 forwards;
+}
+
+@keyframes slideImg {
+    to {
+        opacity: 1;
+    }
+}
+
+.searchInput{
+    display: flex;
+    align-content: center;
+    padding-left: 1.5rem;
+    padding-right: 1rem;
+    height: 2rem;
+    width: 15rem !important;
+    border-radius: 20px;
+}
+
